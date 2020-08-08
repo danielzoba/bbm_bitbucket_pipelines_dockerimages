@@ -9,5 +9,5 @@ RUN apt install -y wine
 
 RUN apt-get clean
 
-ADD toolchain-mingw64.cmake .
+ADD debian10/toolchain-mingw64.cmake .
 
