@@ -7,6 +7,7 @@ RUN apt install -y gcc g++ make cmake
 RUN apt install -y mingw-w64
 RUN apt install -y wine
 RUN apt install -y clang
+RUN apt install -y git
 
 RUN apt-get clean
 
