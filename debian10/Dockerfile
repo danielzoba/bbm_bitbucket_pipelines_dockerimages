@@ -8,3 +8,6 @@ RUN apt install -y mingw-w64
 RUN apt install -y wine
 
 RUN apt-get clean
+
+ADD toolchain-mingw64.cmake .
+
