@@ -6,8 +6,11 @@ RUN apt update
 RUN apt install -y gcc g++ make cmake 
 RUN apt install -y mingw-w64
 RUN apt install -y wine
+RUN apt install -y clang
 
 RUN apt-get clean
 
 ADD debian10/toolchain-mingw64.cmake .
+ADD debian10/toolchain-gcc.cmake .
+ADD debian10/toolchain-clang.cmake .
 
